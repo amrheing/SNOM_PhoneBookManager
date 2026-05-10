@@ -7,6 +7,7 @@ Simple web interface for managing XML phone book
 from flask import Flask, render_template, request, jsonify, send_file
 import re
 import csv
+import html
 import os
 import xml.etree.ElementTree as ET
 from xml.dom import minidom
@@ -76,7 +77,7 @@ class PhoneBookManager:
                 for tag in element_tags:
                     pattern = rf'<{tag}>([^<]*)</{tag}>'
                     match_elem = re.search(pattern, item_content)
-                    contact[tag] = match_elem.group(1) if match_elem else ''
+                    contact[tag] = html.unescape(match_elem.group(1)) if match_elem else ''
                 
                 self.contacts.append(contact)
             
@@ -121,6 +122,17 @@ class PhoneBookManager:
             return True
         return False
     
+    def duplicate_contact(self, index):
+        """Duplicate a contact, inserting the copy after the original"""
+        if 0 <= index < len(self.contacts):
+            import copy
+            duplicate = copy.deepcopy(self.contacts[index])
+            duplicate['index'] = str(self.next_index)
+            self.next_index += 1
+            self.contacts.insert(index + 1, duplicate)
+            return True
+        return False
+
     def delete_contact(self, index):
         """Delete a contact"""
         if 0 <= index < len(self.contacts):
@@ -203,6 +215,9 @@ class PhoneBookManager:
                         # Set default context to 'line1' if empty
                         if header == 'context' and not value:
                             value = 'line1'
+                        # Append " - <number_type>" postfix to name
+                        if header == 'name' and contact.get('number_type'):
+                            value = f"{value} - {contact['number_type']}"
                         row.append(value)
                     writer.writerow(row)
             
@@ -254,6 +269,17 @@ def update_contact(index):
         contact_data = request.get_json()
         if phone_book.update_contact(index, contact_data):
             return jsonify({"success": True, "message": "Contact updated in memory"})
+        else:
+            return jsonify({"success": False, "message": "Contact not found"})
+    except Exception as e:
+        return jsonify({"success": False, "message": str(e)})
+
+@app.route('/api/contacts/<int:index>/duplicate', methods=['POST'])
+def duplicate_contact(index):
+    """Duplicate a contact"""
+    try:
+        if phone_book.duplicate_contact(index):
+            return jsonify({"success": True, "message": "Contact duplicated"})
         else:
             return jsonify({"success": False, "message": "Contact not found"})
     except Exception as e:

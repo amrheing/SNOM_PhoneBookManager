@@ -1,0 +1,730 @@
+
+<tbook e="2">
+<item context="line1" type="" fav="false" mod="true" index="1">
+<name>Ain, Holger</name>
+<number>06021366575</number>
+<number_type>business</number_type>
+<first_name>Holger</first_name>
+<last_name>Ain</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="2">
+<name>Amrhein, Ellen</name>
+<number>60215814944</number>
+<number_type>home</number_type>
+<first_name>Ellen</first_name>
+<last_name>Amrhein</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="3">
+<name>Amrhein, Ellen</name>
+<number>01608491280</number>
+<number_type>mobile</number_type>
+<first_name>Ellen</first_name>
+<last_name>Amrhein</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="4">
+<name>Amrhein, Klaus</name>
+<number>06188993650</number>
+<number_type>home</number_type>
+<first_name>Klaus</first_name>
+<last_name>Amrhein</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="5">
+<name>Amrhein, Klaus</name>
+<number>015122266125</number>
+<number_type>mobile</number_type>
+<first_name>Klaus</first_name>
+<last_name>Amrhein</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="6">
+<name>Amrhein, Maria</name>
+<number>01627257333</number>
+<number_type>mobile</number_type>
+<first_name>Maria</first_name>
+<last_name>Amrhein</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="7">
+<name>Babilon, Tom</name>
+<number>06021366540</number>
+<number_type>business</number_type>
+<first_name>Tom</first_name>
+<last_name>Babilon</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="101">
+<name>Beck, Heiko</name>
+<number>0041585802139</number>
+<number_type>business</number_type>
+<first_name>Heiko</first_name>
+<last_name>Beck</last_name>
+<organization>Swissgrid</organization>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="8">
+<name>Becker, Sonja</name>
+<number>06021366656</number>
+<number_type>business</number_type>
+<first_name>Sonja</first_name>
+<last_name>Becker</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="9">
+<name>Becker, Sonja</name>
+<number>01622662725</number>
+<number_type>mobile</number_type>
+<first_name>Sonja</first_name>
+<last_name>Becker</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="11">
+<name>Betz, Ernst Albert</name>
+<number>06021366322</number>
+<number_type>business</number_type>
+<first_name>Ernst Albert</first_name>
+<last_name>Betz</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="14">
+<name>Busch, Patrick</name>
+<number>06021366342</number>
+<number_type>business</number_type>
+<first_name>Patrick</first_name>
+<last_name>Busch</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="15">
+<name>Busch, Patrick</name>
+<number>01721706918</number>
+<number_type>mobile</number_type>
+<first_name>Patrick</first_name>
+<last_name>Busch</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="16">
+<name>Buzki, Alexander</name>
+<number>06021366682</number>
+<number_type>business</number_type>
+<first_name>Alexander</first_name>
+<last_name>Buzki</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="17">
+<name>Czaja, Adrian</name>
+<number>06021366490</number>
+<number_type>business</number_type>
+<first_name>Adrian</first_name>
+<last_name>Czaja</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="18">
+<name>Czaja, Adrian</name>
+<number>01724621046</number>
+<number_type>mobile</number_type>
+<first_name>Adrian</first_name>
+<last_name>Czaja</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="19">
+<name>Duda, Arek</name>
+<number>02091651335</number>
+<number_type>business</number_type>
+<first_name>Arkadius</first_name>
+<last_name>Duda</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="37">
+<name>Duda, Arek</name>
+<number>01738889348</number>
+<number_type>mobile</number_type>
+<first_name>Arkadius</first_name>
+<last_name>Duda</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="20">
+<name>D&#246;nisch, Julia</name>
+<number>061295197052</number>
+<number_type>home</number_type>
+<first_name>Julia</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="21">
+<name>D&#246;nisch, Julia</name>
+<number>01737060760</number>
+<number_type>mobile</number_type>
+<first_name>Julia</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="22">
+<name>D&#246;nisch, Len</name>
+<number>015901984766</number>
+<number_type>mobile</number_type>
+<first_name>Len</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="99">
+<name>D&#246;nisch, Len</name>
+<number>015110560349</number>
+<number_type>mobile</number_type>
+<first_name>Len</first_name>
+<last_name>D&#806;&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="23">
+<name>D&#246;nisch, Tobias</name>
+<number>01726255662</number>
+<number_type>mobile</number_type>
+<first_name>Tobias</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="93">
+<name>D&#246;nisch, Wolfgang</name>
+<number>0611467474</number>
+<number_type>home</number_type>
+<first_name>Wolfgang</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="94">
+<name>D&#246;nisch, Wolfgang</name>
+<number>01755249454</number>
+<number_type>mobile</number_type>
+<first_name>Wolfgang</first_name>
+<last_name>D&#246;nisch</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="24">
+<name>Engert, Thomas</name>
+<number>01736362321</number>
+<number_type>business</number_type>
+<first_name>Engert</first_name>
+<last_name>Thomas</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="26">
+<name>Frese, Alexej</name>
+<number>06021366558</number>
+<number_type>business</number_type>
+<first_name>Alexej</first_name>
+<last_name>Frese</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="27">
+<name>Ga&#223;mann, Hauke</name>
+<number>04331182285</number>
+<number_type>sip</number_type>
+<first_name>Hauke</first_name>
+<last_name>Ga&#223;mann</last_name>
+</item>
+<item context="line2" type="" fav="false" mod="true" index="28">
+<name>Getr&#228;nke Ostheimer</name>
+<number>06022654590</number>
+<number_type>business</number_type>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="25">
+<name>G&#252;nther, Christian</name>
+<number>03028011712&#8236;</number>
+<number_type>business</number_type>
+<first_name>Christian</first_name>
+<last_name>G&#252;nther</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="29">
+<name>Hahn, Dirk</name>
+<number>06021366317</number>
+<number_type>business</number_type>
+<first_name>Dirk</first_name>
+<last_name>Hahn</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="30">
+<name>Hahn, Dirk</name>
+<number>01622995396</number>
+<number_type>mobile</number_type>
+<first_name>Dirk</first_name>
+<last_name>Hahn</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="31">
+<name>Handy, Darius</name>
+<number>06021366531</number>
+<number_type>business</number_type>
+<first_name>Darius</first_name>
+<last_name>Handy</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="32">
+<name>Handy, Darius</name>
+<number>01622086094</number>
+<number_type>mobile</number_type>
+<first_name>Darius</first_name>
+<last_name>Handy</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="33">
+<name>Herd, Joachim</name>
+<number>06021366429</number>
+<number_type>business</number_type>
+<first_name>Joachim</first_name>
+<last_name>Herd</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="34">
+<name>Herold, Erik</name>
+<number>06021366894</number>
+<number_type>business</number_type>
+<first_name>Erik</first_name>
+<last_name>Herold</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="35">
+<name>Herold, Erik</name>
+<number>01714612689</number>
+<number_type>mobile</number_type>
+<first_name>Erik</first_name>
+<last_name>Herold</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="36">
+<name>Jakob, Holger</name>
+<number>06021366867</number>
+<number_type>business</number_type>
+<first_name>Holger</first_name>
+<last_name>Jakob</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="38">
+<name>Kelkar, Rutwik</name>
+<number>06021366432</number>
+<number_type>business</number_type>
+<first_name>Rutwik</first_name>
+<last_name>Kelkar</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="39">
+<name>Kern, Oliver</name>
+<number>06021366658</number>
+<number_type>business</number_type>
+<first_name>Oliver</first_name>
+<last_name>Kern</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="40">
+<name>Kirpal, Irina</name>
+<number>06021366305</number>
+<number_type>business</number_type>
+<first_name>Irina</first_name>
+<last_name>Kirpal</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="41">
+<name>Koel, Andreas</name>
+<number>06021366396</number>
+<number_type>business</number_type>
+<first_name>Andreas</first_name>
+<last_name>Koel</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="42">
+<name>Koel, Andreas</name>
+<number>015201804472</number>
+<number_type>mobile</number_type>
+<first_name>Andreas</first_name>
+<last_name>Koel</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="43">
+<name>Kolbenschlag, Gabi</name>
+<number>028619085410</number>
+<number_type>home</number_type>
+<first_name>Gabi</first_name>
+<last_name>Kolbenschlag</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="44">
+<name>Kolbenschlag, Gabi</name>
+<number>015110268591</number>
+<number_type>mobile</number_type>
+<first_name>Gabi</first_name>
+<last_name>Kolbenschlag</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="45">
+<name>Kubat, Peter</name>
+<number>060213697277</number>
+<number_type>business</number_type>
+<first_name>Peter</first_name>
+<last_name>Kubat</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="46">
+<name>Kuhr, Guido</name>
+<number>06021366861</number>
+<number_type>business</number_type>
+<first_name>Guido</first_name>
+<last_name>Kuhr</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="47">
+<name>Kuhr, Guido</name>
+<number>015254559753</number>
+<number_type>mobile</number_type>
+<first_name>Guido</first_name>
+<last_name>Kuhr</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="48">
+<name>K&#228;mmerling, Bernd</name>
+<number>06021366556</number>
+<number_type>business</number_type>
+<first_name>Bernd</first_name>
+<last_name>K&#228;mmerling</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="49">
+<name>K&#252;nzel, Olaf</name>
+<number>01607486609</number>
+<number_type>mobile</number_type>
+<first_name>Olaf</first_name>
+<last_name>K&#252;nzel</last_name>
+</item>
+<item context="line2" type="" fav="false" mod="true" index="50">
+<name>Lange, Nina</name>
+<number>060222088971</number>
+<number_type>home</number_type>
+<first_name>Nina</first_name>
+<last_name>Lange</last_name>
+</item>
+<item context="line2" type="" fav="false" mod="true" index="51">
+<name>Lange, Nina</name>
+<number>015201724446</number>
+<number_type>mobile</number_type>
+<first_name>Nina</first_name>
+<last_name>Lange</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="52">
+<name>Lietz, Joachim</name>
+<number>06021366363</number>
+<number_type>business</number_type>
+<first_name>Joachim</first_name>
+<last_name>Lietz</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="53">
+<name>Lietz, Joachim</name>
+<number>01743203007</number>
+<number_type>mobile</number_type>
+<first_name>Joachim</first_name>
+<last_name>Lietz</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="54">
+<name>Lorek, Helmut</name>
+<number>06021366311</number>
+<number_type>business</number_type>
+<first_name>Helmut</first_name>
+<last_name>Lorek</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="55">
+<name>Lorek, Helmut</name>
+<number>01735377017</number>
+<number_type>mobile</number_type>
+<first_name>Helmut</first_name>
+<last_name>Lorek</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="56">
+<name>Luck, Andreas</name>
+<number>06021366335</number>
+<number_type>business</number_type>
+<first_name>Andreas</first_name>
+<last_name>Luck</last_name>
+</item>
+<item context="line2" type="" fav="false" mod="true" index="13">
+<name>Maier (Augenarzt)</name>
+<number>06021550208&#8236;</number>
+<number_type>sip</number_type>
+<first_name>Alois</first_name>
+<last_name>Maier</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="57">
+<name>Neufingerl, Frank</name>
+<number>06021366693</number>
+<number_type>business</number_type>
+<first_name>Frank</first_name>
+<last_name>Neufingerl</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="58">
+<name>Neufingerl, Frank</name>
+<number>01714633165</number>
+<number_type>mobile</number_type>
+<first_name>Frank</first_name>
+<last_name>Neufingerl</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="59">
+<name>Nitschke, Oliver</name>
+<number>06021366671</number>
+<number_type>business</number_type>
+<first_name>Oliver</first_name>
+<last_name>Nitschke</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="60">
+<name>Nitschke, Oliver</name>
+<number>015209092196</number>
+<number_type>mobile</number_type>
+<first_name>Oliver</first_name>
+<last_name>Nitschke</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="61">
+<name>Philipp, Edmund</name>
+<number>06021366343</number>
+<number_type>business</number_type>
+<first_name>Edmund</first_name>
+<last_name>Philipp</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="62">
+<name>Philipp, Edmund</name>
+<number>01714633161</number>
+<number_type>mobile</number_type>
+<first_name>Edmund</first_name>
+<last_name>Philipp</last_name>
+</item>
+<item context="line2" type="" fav="false" mod="true" index="63">
+<name>Rachor, Mario</name>
+<number>0602266020</number>
+<number_type>business</number_type>
+<first_name>Mario</first_name>
+<last_name>Rachor</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="64">
+<name>Rummler, Jan-Eilhard</name>
+<number>06021366325</number>
+<number_type>business</number_type>
+<first_name>Jan-Eilhard</first_name>
+<last_name>Rummler</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="65">
+<name>Rummler, Jan-Eilhard</name>
+<number>01713538602</number>
+<number_type>mobile</number_type>
+<first_name>Jan-Eilhard</first_name>
+<last_name>Rummler</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="66">
+<name>Sauer, Ingo</name>
+<number>06021366439</number>
+<number_type>business</number_type>
+<first_name>Ingo</first_name>
+<last_name>Sauer</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="67">
+<name>Sauer, Ingo</name>
+<number>01719951643</number>
+<number_type>mobile</number_type>
+<first_name>Ingo</first_name>
+<last_name>Sauer</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="68">
+<name>Scheidhuber, Martin</name>
+<number>06021366881</number>
+<number_type>business</number_type>
+<first_name>Martin</first_name>
+<last_name>Scheidhuber</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="69">
+<name>Scheidhuber, Martin</name>
+<number>015254537653</number>
+<number_type>mobile</number_type>
+<first_name>Martin</first_name>
+<last_name>Scheidhuber</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="70">
+<name>Schneider, Ingrid</name>
+<number>06021480550</number>
+<number_type>home</number_type>
+<first_name>Ingrid</first_name>
+<last_name>Schneider</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="71">
+<name>Schneider, Ingrid</name>
+<number>01756106105</number>
+<number_type>mobile</number_type>
+<first_name>Ingrid</first_name>
+<last_name>Schneider</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="72">
+<name>Schreck, Rainer</name>
+<number>06021366574</number>
+<number_type>business</number_type>
+<first_name>Rainer</first_name>
+<last_name>Schreck</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="73">
+<name>Schreck, Rainer</name>
+<number>015258932716</number>
+<number_type>mobile</number_type>
+<first_name>Rainer</first_name>
+<last_name>Schreck</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="74">
+<name>Schuck, Jacqueline</name>
+<number>06021366487</number>
+<number_type>business</number_type>
+<first_name>Jacqueline</first_name>
+<last_name>Schuck</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="75">
+<name>Schuck, Jacqueline</name>
+<number>015201518291</number>
+<number_type>mobile</number_type>
+<first_name>Jacqueline</first_name>
+<last_name>Schuck</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="76">
+<name>Schuler, Ansgar</name>
+<number>01787878543</number>
+<number_type>mobile</number_type>
+<first_name>Ansgar</first_name>
+<last_name>Schuler</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="77">
+<name>Schuler, Rene</name>
+<number>06021366641</number>
+<number_type>business</number_type>
+<first_name>Rene</first_name>
+<last_name>Schuler</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="78">
+<name>Schuler, Rene</name>
+<number>01724526725</number>
+<number_type>mobile</number_type>
+<first_name>Rene</first_name>
+<last_name>Schuler</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="10">
+<name>Sell, Carsten</name>
+<number>01735377008&#8236;</number>
+<number_type>mobile</number_type>
+<first_name>Carsten</first_name>
+<last_name>Sell</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="12">
+<name>Sell, Carsten</name>
+<number>03088096685&#8236;</number>
+<number_type>fixed</number_type>
+<first_name>Carsten</first_name>
+<last_name>Sell</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="79">
+<name>Sport D&#246;nisch</name>
+<number>0611465634</number>
+<number_type>business</number_type>
+<first_name>D&#246;nisch</first_name>
+<last_name>Wolfgang</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="80">
+<name>Stapf, Tobias</name>
+<number>06021366886</number>
+<number_type>business</number_type>
+<first_name>Tobias</first_name>
+<last_name>Stapf</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="100">
+<name>Stoop, Pascal</name>
+<number>0041585802530</number>
+<number_type>business</number_type>
+<first_name>Pascal</first_name>
+<last_name>Stoop</last_name>
+<organization>Swissgrid</organization>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="81">
+<name>Strobel, Matthias</name>
+<number>06021366555</number>
+<number_type>business</number_type>
+<first_name>Matthias</first_name>
+<last_name>Strobel</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="82">
+<name>Strobel, Matthias</name>
+<number>01704430991</number>
+<number_type>mobile</number_type>
+<first_name>Matthias</first_name>
+<last_name>Strobel</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="83">
+<name>Tobias, Manfred</name>
+<number>06021366481</number>
+<number_type>business</number_type>
+<first_name>Manfred</first_name>
+<last_name>Tobias</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="84">
+<name>Tobias, Manfred</name>
+<number>01741941639</number>
+<number_type>mobile</number_type>
+<first_name>Manfred</first_name>
+<last_name>Tobias</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="85">
+<name>Tollkoetter, Daniel</name>
+<number>06021366858</number>
+<number_type>business</number_type>
+<first_name>Daniel</first_name>
+<last_name>Tollkoetter</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="86">
+<name>Tomczak, Hermann</name>
+<number>06021366414</number>
+<number_type>business</number_type>
+<first_name>Hermann</first_name>
+<last_name>Tomczak</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="87">
+<name>Tomczak, Hermann</name>
+<number>01732474713</number>
+<number_type>mobile</number_type>
+<first_name>Hermann</first_name>
+<last_name>Tomczak</last_name>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="88">
+<name>Trapp, Maike</name>
+<number>06971431133</number>
+<number_type>home</number_type>
+<first_name>Maike</first_name>
+<last_name>Trapp</last_name>
+<group>family</group>
+</item>
+<item context="line2" type="vip" fav="false" mod="true" index="89">
+<name>Trapp, Maike</name>
+<number>01782033087</number>
+<number_type>mobile</number_type>
+<first_name>Maike</first_name>
+<last_name>Trapp</last_name>
+<group>family</group>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="90">
+<name>Wagner, Michael</name>
+<number>06021366660</number>
+<number_type>business</number_type>
+<first_name>Michael</first_name>
+<last_name>Wagner</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="91">
+<name>Wagner, Michael</name>
+<number>01749184304</number>
+<number_type>mobile</number_type>
+<first_name>Michael</first_name>
+<last_name>Wagner</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="92">
+<name>Weiretter, Tobias</name>
+<number>01743457531</number>
+<number_type>mobile</number_type>
+<first_name>Tobias</first_name>
+<last_name>Weiretter</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="95">
+<name>Wyschkon, Marcus</name>
+<number>084429698272</number>
+<number_type>business</number_type>
+<first_name>Marcus</first_name>
+<last_name>Wyschkon</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="96">
+<name>Wyschkon, Marcus</name>
+<number>01711922341</number>
+<number_type>mobile</number_type>
+<first_name>Marcus</first_name>
+<last_name>Wyschkon</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="97">
+<name>Zang, Tobias</name>
+<number>06021366433</number>
+<number_type>business</number_type>
+<first_name>Tobias</first_name>
+<last_name>Zang</last_name>
+</item>
+<item context="line1" type="" fav="false" mod="true" index="98">
+<name>Zang, Tobias</name>
+<number>01727066584</number>
+<number_type>mobile</number_type>
+<first_name>Tobias</first_name>
+<last_name>Zang</last_name>
+</item>
+</tbook>
